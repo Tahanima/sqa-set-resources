@@ -38,6 +38,7 @@ A curated list of resources for SQA/SET role.
 * [BBST Video Lectures](https://bbst.courses/videos/)
 
 ## GitHub Repositories
+* [Agent QA](https://github.com/vostride/agent-qa) - Source-available CLI and MCP tool for running natural-language web and mobile test scenarios with replayable evidence. Licensed under FSL-1.1-ALv2, with each release converting to Apache-2.0 after two years.
 * [Awesome Appium](https://github.com/SrinivasanTarget/awesome-appium) - A curated list of delightful Appium resources.
 * [Awesome JMeter](https://github.com/aliesbelik/awesome-jmeter) - A collection of resources covering different aspects of JMeter usage.
 * [Awesome Penetration Testing](https://github.com/enaqx/awesome-pentest) - A collection of awesome penetration testing and offensive cybersecurity resources.
